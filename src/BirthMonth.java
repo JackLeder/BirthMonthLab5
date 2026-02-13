@@ -31,7 +31,6 @@ public class BirthMonth {
 
         } else {
             trash = input.nextLine();
-            input.nextLine();
             System.out.println("Incorrect month entered must be an integer you did: " + trash);
             System.exit(0);
 
