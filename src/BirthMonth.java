@@ -15,7 +15,7 @@ import java.util.Scanner;
 public class BirthMonth {
 
     public static void main(String[] args) {
-        int trash;
+        String trash;
         Scanner input = new Scanner(System.in);
         System.out.print("\nEnter your birth month (1-12): ");
 
@@ -30,9 +30,10 @@ public class BirthMonth {
                 System.out.println("Your birth month is: " + Month);
 
         } else {
-            trash = input.nextInt();
+            trash = input.nextLine();
             input.nextLine();
             System.out.println("Incorrect month entered must be an integer you did: " + trash);
+            System.exit(0);
 
         }
 
